@@ -1,0 +1,19 @@
+control_id,area_id,control_type,start_time,end_time,time_slot,impact_level,description,dt
+C20260520000001,A003,temporary,2026-05-20 08:15:00,2026-05-20 11:15:00,morning_peak,3,temporary public event control,2026-05-20
+C20260520000002,A006,limited,2026-05-20 05:30:00,2026-05-20 09:30:00,early_morning,1,temporary altitude restriction,2026-05-20
+C20260520000003,A006,forbidden,2026-05-20 18:00:00,2026-05-20 19:00:00,evening_peak,4,emergency no-fly control,2026-05-20
+C20260520000004,A004,forbidden,2026-05-20 13:00:00,2026-05-20 16:00:00,daytime,4,major event no-fly area,2026-05-20
+C20260520000005,A004,limited,2026-05-20 08:15:00,2026-05-20 10:15:00,morning_peak,1,temporary altitude restriction,2026-05-20
+C20260520000006,A008,limited,2026-05-20 13:00:00,2026-05-20 15:00:00,daytime,1,temporary altitude restriction,2026-05-20
+C20260520000007,A001,limited,2026-05-20 18:00:00,2026-05-20 21:00:00,evening_peak,2,dense activity area limit,2026-05-20
+C20260520000008,A007,limited,2026-05-20 21:15:00,2026-05-21 01:15:00,night,3,temporary altitude restriction,2026-05-20
+C20260520000009,A007,limited,2026-05-20 08:00:00,2026-05-20 11:00:00,morning_peak,3,temporary altitude restriction,2026-05-20
+C20260520000010,A009,temporary,2026-05-20 21:30:00,2026-05-21 01:30:00,night,2,temporary public event control,2026-05-20
+C20260520000011,A010,limited,2026-05-20 08:30:00,2026-05-20 11:30:00,morning_peak,2,low-altitude corridor capacity limit,2026-05-20
+C20260520000012,A011,limited,2026-05-20 05:15:00,2026-05-20 08:15:00,early_morning,1,low-altitude corridor capacity limit,2026-05-20
+C20260520000013,A004,limited,2026-05-20 05:15:00,2026-05-20 07:15:00,early_morning,2,dense activity area limit,2026-05-20
+C20260520000014,A009,temporary,2026-05-20 18:00:00,2026-05-20 22:00:00,evening_peak,3,temporary public event control,2026-05-20
+C20260520000015,A001,forbidden,2026-05-20 13:15:00,2026-05-20 16:15:00,daytime,5,major event no-fly area,2026-05-20
+C20260520000016,A001,temporary,2026-05-20 21:15:00,2026-05-20 23:15:00,night,4,weather-related temporary control,2026-05-20
+C20260520000017,A001,temporary,2026-05-20 08:00:00,2026-05-20 10:00:00,morning_peak,2,weather-related temporary control,2026-05-20
+C20260520000018,A012,temporary,2026-05-20 08:30:00,2026-05-20 09:30:00,morning_peak,4,temporary public event control,2026-05-20

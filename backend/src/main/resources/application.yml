@@ -1,0 +1,12 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: low-altitude-backend
+  datasource:
+    url: jdbc:mysql://localhost:3306/low_altitude_logistics?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=Asia/Shanghai&characterEncoding=utf8
+    username: ${MYSQL_USER:low_altitude_app}
+    password: ${MYSQL_PASSWORD:low_altitude_app_123}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+

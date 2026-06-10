@@ -1,0 +1,13 @@
+area_id,area_name,district_name,area_type,center_lng,center_lat,population_level,logistics_demand_level
+A001,Nanshan Science Park,Nanshan,industrial,113.9437,22.5405,5,5
+A002,Shenzhen Bay Headquarters,Nanshan,business,113.9587,22.5153,5,5
+A003,Futian CBD,Futian,business,114.055,22.5431,5,5
+A004,Huaqiangbei Commercial Area,Futian,business,114.085,22.5454,5,4
+A005,Luohu Port,Luohu,transport_hub,114.1178,22.5329,5,4
+A006,Shenzhen North Railway Station,Longhua,transport_hub,114.0292,22.609,5,5
+A007,Baoan International Airport,Baoan,transport_hub,113.8107,22.6393,4,5
+A008,Qianhai Cooperation Zone,Nanshan,business,113.8831,22.5165,4,5
+A009,Longgang Universiade Center,Longgang,residential,114.212,22.6932,4,3
+A010,Pingshan High-tech Zone,Pingshan,industrial,114.3502,22.7088,3,4
+A011,Yantian Port,Yantian,transport_hub,114.2655,22.5846,3,4
+A012,Guangming Science City,Guangming,campus,113.9358,22.7488,3,4

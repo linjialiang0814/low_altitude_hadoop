@@ -1,0 +1,31 @@
+route_id,start_area_id,end_area_id,start_point_name,end_point_name,flight_distance_km,avg_flight_time_min,success_rate,risk_level,max_payload_kg,route_status
+R001,A006,A001,Shenzhen North Railway Station Low-altitude Hub,Nanshan Science Park Drone Port,12.9,20.25,0.8703,3,3.8,limited
+R002,A007,A008,Baoan International Airport Logistics Node,Qianhai Cooperation Zone Logistics Node,17.43,28.67,0.8845,4,3.8,limited
+R003,A007,A011,Baoan International Airport Logistics Node,Yantian Port Drone Port,50.44,71.41,0.8732,4,5.9,active
+R004,A011,A001,Yantian Port UAV Station,Nanshan Science Park Low-altitude Hub,37.98,62.04,0.8485,4,6.5,limited
+R005,A009,A002,Longgang Universiade Center Low-altitude Hub,Shenzhen Bay Headquarters Drone Port,35.67,65.48,0.9459,2,6.1,active
+R006,A005,A004,Luohu Port Low-altitude Hub,Huaqiangbei Commercial Area Low-altitude Hub,3.97,10.9,0.9313,2,7.0,active
+R007,A011,A008,Yantian Port Logistics Node,Qianhai Cooperation Zone Drone Port,41.9,63.38,0.8412,4,3.9,limited
+R008,A006,A008,Shenzhen North Railway Station Drone Port,Qianhai Cooperation Zone Low-altitude Hub,19.25,27.3,0.8793,4,3.4,limited
+R009,A010,A002,Pingshan High-tech Zone Drone Port,Shenzhen Bay Headquarters UAV Station,48.05,85.05,0.9439,2,6.4,active
+R010,A004,A003,Huaqiangbei Commercial Area Drone Port,Futian CBD Low-altitude Hub,3.23,10.02,0.9727,1,6.0,active
+R011,A002,A008,Shenzhen Bay Headquarters Drone Port,Qianhai Cooperation Zone Low-altitude Hub,8.65,14.27,0.9645,1,4.9,active
+R012,A007,A001,Baoan International Airport UAV Station,Nanshan Science Park Logistics Node,18.23,24.83,0.8024,5,7.0,active
+R013,A011,A009,Yantian Port Logistics Node,Longgang Universiade Center Drone Port,14.09,19.14,0.8462,4,7.6,limited
+R014,A004,A001,Huaqiangbei Commercial Area Drone Port,Nanshan Science Park Low-altitude Hub,16.36,27.97,0.9856,1,3.2,limited
+R015,A001,A002,Nanshan Science Park Low-altitude Hub,Shenzhen Bay Headquarters Drone Port,3.57,8.25,0.947,1,6.2,active
+R016,A008,A005,Qianhai Cooperation Zone Low-altitude Hub,Luohu Port Logistics Node,26.52,32.93,0.8394,4,6.1,active
+R017,A011,A004,Yantian Port Drone Port,Huaqiangbei Commercial Area Drone Port,21.73,37.38,0.8352,4,6.8,limited
+R018,A001,A010,Nanshan Science Park Drone Port,Pingshan High-tech Zone Logistics Node,49.74,69.5,0.9549,2,5.0,active
+R019,A003,A011,Futian CBD Low-altitude Hub,Yantian Port Logistics Node,23.77,31.01,0.8313,5,4.7,active
+R020,A002,A005,Shenzhen Bay Headquarters Low-altitude Hub,Luohu Port Low-altitude Hub,17.47,31.67,0.8945,3,4.2,active
+R021,A004,A002,Huaqiangbei Commercial Area Logistics Node,Shenzhen Bay Headquarters UAV Station,15.22,31.07,0.9311,2,4.0,active
+R022,A010,A004,Pingshan High-tech Zone Drone Port,Huaqiangbei Commercial Area Low-altitude Hub,36.2,57.07,0.9143,2,7.7,closed
+R023,A003,A008,Futian CBD Logistics Node,Qianhai Cooperation Zone Logistics Node,18.82,28.27,0.9105,2,4.2,limited
+R024,A007,A004,Baoan International Airport Logistics Node,Huaqiangbei Commercial Area Low-altitude Hub,31.07,56.14,0.8656,4,4.2,active
+R025,A011,A002,Yantian Port Low-altitude Hub,Shenzhen Bay Headquarters Drone Port,34.1,58.38,0.8467,4,7.3,active
+R026,A006,A011,Shenzhen North Railway Station Low-altitude Hub,Yantian Port Logistics Node,26.7,49.31,0.8432,4,6.2,active
+R027,A012,A011,Guangming Science City UAV Station,Yantian Port Drone Port,41.72,65.97,0.8457,4,3.3,limited
+R028,A001,A011,Nanshan Science Park Low-altitude Hub,Yantian Port Low-altitude Hub,34.67,52.32,0.8622,4,6.7,active
+R029,A004,A008,Huaqiangbei Commercial Area Low-altitude Hub,Qianhai Cooperation Zone Low-altitude Hub,23.02,40.24,0.873,3,5.3,active
+R030,A012,A003,Guangming Science City Drone Port,Futian CBD Low-altitude Hub,27.32,41.22,0.8796,3,7.1,active

@@ -1,0 +1,27 @@
+USE low_altitude_logistics;
+
+DESCRIBE FORMATTED dwd_dim_area;
+DESCRIBE FORMATTED dwd_uav_route;
+DESCRIBE FORMATTED dwd_traffic_flow;
+DESCRIBE FORMATTED dwd_delivery_order;
+DESCRIBE FORMATTED dwd_weather;
+DESCRIBE FORMATTED dwd_airspace_control;
+DESCRIBE FORMATTED dwd_uav_flight_record;
+DESCRIBE FORMATTED dwd_data_quality_report;
+DESCRIBE FORMATTED dwd_data_quality_summary;
+
+DESCRIBE FORMATTED dws_area_day_stats;
+DESCRIBE FORMATTED dws_route_day_stats;
+DESCRIBE FORMATTED dws_airspace_control_day_stats;
+DESCRIBE FORMATTED dws_area_time_slot_stats;
+DESCRIBE FORMATTED dws_airspace_control_time_slot_stats;
+
+DESCRIBE FORMATTED ads_area_recommendation;
+DESCRIBE FORMATTED ads_delivery_mode_compare;
+DESCRIBE FORMATTED ads_route_efficiency_rank;
+
+DESCRIBE FORMATTED spark_ads_area_recommendation;
+DESCRIBE FORMATTED spark_ads_area_time_slot_recommendation;
+DESCRIBE FORMATTED spark_ads_delivery_mode_compare;
+DESCRIBE FORMATTED spark_ads_route_efficiency_rank;
+DESCRIBE FORMATTED spark_ads_area_overall_recommendation;
